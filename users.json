@@ -1,0 +1,4 @@
+[
+  { "empId": "EMP101", "name": "Mandar", "password": "pass" },
+  { "empId": "EMP102", "name": "Amir", "password": "pass" }
+]

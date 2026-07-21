@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assessment Results - Kopran LMS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="center-layout">
+    <div class="card result-card">
+        <div class="result-header">
+            <div id="resultIcon" class="result-badge"></div>
+            <h2 id="resultStatus">PASS</h2>
+        </div>
+
+        <div class="result-details">
+            <p>Employee Name: <strong id="resName">-</strong></p>
+            <p>Employee ID: <strong id="resId">-</strong></p>
+            <p>Score: <strong id="resScore">0%</strong></p>
+            <p>Attempt Count: <strong id="resAttempt">1</strong></p>
+            <p id="syncStatus" class="sync-status">Syncing with Google Sheets...</p>
+        </div>
+
+        <div class="result-actions">
+            <button id="retestActionBtn" class="btn btn-secondary">Retake Test</button>
+            <button id="finishBtn" class="btn btn-primary" onclick="logout()">Exit System</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            initResultPage();
+        });
+    </script>
+</body>
+</html>

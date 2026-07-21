@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Training Modules - Kopran LMS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="nav-brand">Kopran Ethics Training</div>
+        <div class="nav-user" id="userInfo"></div>
+    </header>
+
+    <main class="container">
+        <div class="card slide-card">
+            <div class="slide-header">
+                <span class="badge" id="sectionBadge">Section 0</span>
+                <h2 id="slideTitle">Loading Slide...</h2>
+            </div>
+            
+            <div class="progress-bar-container">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+
+            <div class="slide-body">
+                <div class="slide-content" id="slideBullets"></div>
+                <div class="slide-media" id="slideMedia"></div>
+            </div>
+
+            <div class="slide-footer">
+                <button id="prevBtn" class="btn btn-secondary">Previous</button>
+                <span id="slideCounter">Slide 1 of 18</span>
+                <button id="audioBtn" class="btn btn-icon">🔊 Voiceover (Optional)</button>
+                <button id="nextBtn" class="btn btn-primary">Next</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            initTrainingPage();
+        });
+    </script>
+</body>
+</html>

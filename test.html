@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Assessment - Kopran LMS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="nav-brand">Final Compliance Assessment</div>
+        <div class="nav-user" id="userInfo"></div>
+    </header>
+
+    <main class="container">
+        <div class="card test-card">
+            <div class="test-header">
+                <span class="badge" id="questionBadge">Question 1 of 20</span>
+                <div class="progress-bar-container">
+                    <div class="progress-bar" id="testProgressBar"></div>
+                </div>
+            </div>
+
+            <div class="test-body">
+                <h3 id="questionText">Question Content</h3>
+                <div class="options-container" id="testOptions"></div>
+            </div>
+
+            <div class="test-footer">
+                <button id="nextQuestionBtn" class="btn btn-primary" disabled>Next Question</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            initTestPage();
+        });
+    </script>
+</body>
+</html>

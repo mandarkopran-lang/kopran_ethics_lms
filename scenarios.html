@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workplace Scenarios - Kopran LMS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="nav-brand">Workplace Scenario Interactions</div>
+        <div class="nav-user" id="userInfo"></div>
+    </header>
+
+    <main class="container">
+        <div class="card scenario-card">
+            <div class="scenario-header">
+                <span class="badge" id="scenarioBadge">Scenario 1</span>
+                <h3 id="scenarioTitle">Title</h3>
+            </div>
+
+            <div class="scenario-body">
+                <p id="scenarioText" class="scenario-description"></p>
+                <div class="options-container" id="optionsContainer"></div>
+                <div id="feedbackBox" class="feedback-box hidden"></div>
+            </div>
+
+            <div class="scenario-footer">
+                <button id="nextScenarioBtn" class="btn btn-primary hidden">Next Scenario</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            initScenariosPage();
+        });
+    </script>
+</body>
+</html>
